@@ -44,25 +44,6 @@ Worked with **Python, SQL, Excel, and Jupyter Notebook** to clean and process da
 
 The internship strengthened practical understanding of **Data Analytics, Machine Learning workflows, Exploratory Data Analysis (EDA), and real-world problem solving through data-driven approaches**.
 
-
-## 🚀 Projects
-
-### 🔹 IoT-Based Real-Time System for Sewage Worker Safety
-Developed an **IoT-based real-time monitoring system** aimed at improving sewage worker safety by detecting hazardous gases and monitoring environmental conditions in confined spaces.  
-
-Integrated multiple hardware components including **MQ2 Gas Sensor, DHT11 Sensor, Ultrasonic Sensor, and ESP8266 Wi-Fi Module** for real-time monitoring and wireless communication. Implemented automated alert mechanisms using **SMS/mobile notifications and buzzer alerts** to immediately notify workers and supervisors when unsafe conditions were detected.  
-
-Focused on building a reliable, cost-effective, and real-time safety solution to reduce workplace risks and improve emergency response in hazardous environments.
-
----
-
-### 🔹 AI-Based Health Advisory System Using Machine Learning & Deep Learning
-Developed an **AI-powered Health Advisory System** using **Machine Learning (ML) and Deep Learning (DL)** techniques to support healthcare prediction and patient monitoring.  
-
-Designed and developed a web-based application for entering patient medical information and generating predictive insights, particularly for **Chronic Kidney Disease (CKD) prediction**. The system analyzes medical parameters using ML/DL models and provides healthcare recommendations based on prediction outcomes.  
-
-This research work was presented at the **IEEE International Conference on Computing, Communication, Control and Cyber-Physical Systems (I5CPS-2026)**, strengthening knowledge in AI-driven healthcare solutions and research-based problem solving.
-
 ---
 
 ## 🏆 Certifications
@@ -71,6 +52,7 @@ This research work was presented at the **IEEE International Conference on Compu
 ✔️ UiPath – Explore Automation Development with UiPath Studio  
 ✔️ CCNAv7: Introduction to Networks  
 ✔️ NPTEL – Basic Construction Materials  
+
 
 ---
 
